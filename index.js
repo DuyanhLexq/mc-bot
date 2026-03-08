@@ -26,6 +26,8 @@ function createBot() {
     port: config.port,
     username: config.username,
     version: config.version,
+    keepAlive:true,
+    connectTimeout:60000
   });
 
   bot.loadPlugin(pathfinder);
