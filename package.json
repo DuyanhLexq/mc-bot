@@ -1,0 +1,14 @@
+{
+  "name": "mc-afk-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@google/genai": "^1.44.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mineflayer": "^4.15.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "node-fetch": "^3.3.2",
+    "vec3": "^0.1.10"
+  }
+}
